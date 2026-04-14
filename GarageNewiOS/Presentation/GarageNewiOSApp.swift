@@ -1,11 +1,5 @@
-//
-//  GarageNewiOSApp.swift
-//  GarageNewiOS
-//
-//  Created by Rodolfo Gutiérrez on 14/4/26.
-//
-
 import SwiftUI
+import SwiftData
 
 @main
 struct GarageNewiOSApp: App {
@@ -13,5 +7,6 @@ struct GarageNewiOSApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(AppContainer.shared.modelContainer)
     }
 }

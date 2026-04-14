@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1218 1690">
+  <defs>
+    <style>
+      .car-line {
+        fill: none;
+        stroke: #222222;
+        stroke-width: 12;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .car-fill {
+        fill: #FFFFFF;
+      }
+      .text-label {
+        font-family: sans-serif;
+        font-size: 48px;
+        font-weight: bold;
+        fill: #222222;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+  
+  <!-- Fondo para visualización -->
+  <rect width="1218" height="1690" fill="#f8f9fa" opacity="0.2"/>
+  
+  <!-- Llantas -->
+  <rect class="car-line car-fill" x="180" y="350" width="80" height="180" rx="30"/> <!-- Delantera Izquierda -->
+  <rect class="car-line car-fill" x="958" y="350" width="80" height="180" rx="30"/> <!-- Delantera Derecha -->
+  <rect class="car-line car-fill" x="180" y="1050" width="80" height="180" rx="30"/> <!-- Trasera Izquierda -->
+  <rect class="car-line car-fill" x="958" y="1050" width="80" height="180" rx="30"/> <!-- Trasera Derecha -->
+
+  <!-- Espejos Laterales -->
+  <path class="car-line car-fill" d="M 250,580 C 200,580 180,620 180,650 L 250,650 Z"/>
+  <path class="car-line car-fill" d="M 968,580 C 1018,580 1038,620 1038,650 L 968,650 Z"/>
+
+  <!-- Chasis Principal -->
+  <path class="car-line car-fill" d="M 300,250 C 350,180 868,180 918,250 L 968,700 L 968,1250 C 968,1350 918,1380 868,1390 C 800,1400 418,1400 350,1390 C 300,1380 250,1350 250,1250 L 250,700 Z"/>
+
+  <!-- Capó (Hood) -->
+  <path class="car-line" d="M 320,280 L 898,280 C 898,280 880,500 850,550 L 368,550 C 338,500 320,280 320,280 Z"/>
+  
+  <!-- Parabrisas (Windshield) -->
+  <path class="car-line" d="M 368,550 C 400,530 818,530 850,550 L 880,680 C 880,680 800,700 609,700 C 418,700 338,680 338,680 Z"/>
+
+  <!-- Techo (Roof) -->
+  <rect class="car-line" x="350" y="700" width="518" height="500" rx="40"/>
+
+  <!-- Vidrio Trasero / Medallón -->
+  <path class="car-line" d="M 350,1200 L 868,1200 L 858,1280 C 800,1300 418,1300 360,1280 Z"/>
+
+  <!-- Portón Trasero (Hatch) -->
+  <path class="car-line" d="M 360,1280 C 418,1300 800,1300 858,1280 L 880,1350 C 800,1370 418,1370 338,1350 Z"/>
+
+  <!-- Puertas y Manillas -->
+  <path class="car-line" d="M 250,650 L 338,680 L 350,850 L 250,850 Z"/> <!-- DI -->
+  <rect class="car-line" x="260" y="800" width="40" height="12" rx="4"/>
+
+  <path class="car-line" d="M 250,850 L 350,850 L 350,1150 L 250,1150 Z"/> <!-- TI -->
+  <rect class="car-line" x="260" y="1100" width="40" height="12" rx="4"/>
+
+  <path class="car-line" d="M 968,650 L 880,680 L 868,850 L 968,850 Z"/> <!-- DD -->
+  <rect class="car-line" x="918" y="800" width="40" height="12" rx="4"/>
+
+  <path class="car-line" d="M 968,850 L 868,850 L 868,1150 L 968,1150 Z"/> <!-- TD -->
+  <rect class="car-line" x="918" y="1100" width="40" height="12" rx="4"/>
+
+  <!-- Luces Delanteras -->
+  <rect class="car-line" x="320" y="220" width="120" height="40" rx="10"/>
+  <rect class="car-line" x="778" y="220" width="120" height="40" rx="10"/>
+
+  <!-- Luces Traseras -->
+  <rect class="car-line" x="270" y="1320" width="100" height="40" rx="10"/>
+  <rect class="car-line" x="848" y="1320" width="100" height="40" rx="10"/>
+
+  <!-- Etiquetas -->
+  <text x="609" y="120" class="text-label">Delantero</text>
+  <text x="609" y="1550" class="text-label">Trasero</text>
+
+</svg>
